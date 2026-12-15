@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "codigo": "08",
+    "imagen": "08.jpg",
+    "descripcion": "Marca de molde"
+  },
+  {
+    "id": 2,
+    "codigo": "36d",
+    "imagen": "36d.jpg",
+    "descripcion": "Daño por manejo de pintura"
+  },
+  {
+    "id": 3,
+    "codigo": "55",
+    "imagen": "55.jpg",
+    "descripcion": "Porosidad"
+  },
+  {
+    "id": 4,
+    "codigo": "22I",
+    "imagen": "22I.jpg",
+    "descripcion": "Porosidad de interior RW"
+  },
+  {
+    "id": 5,
+    "codigo": "54p",
+    "imagen": "54p.jpg",
+    "descripcion": "Contaminación de pintura"
+  },
+  {
+    "id": 6,
+    "codigo": "54m",
+    "imagen": "54m.jpg",
+    "descripcion": "Contaminación de metal"
+  },
+  {
+    "id": 7,
+    "codigo": "36d",
+    "imagen": "36d.jpg",
+    "descripcion": "Marca de maquinado en la cara"
+  },
+  {
+    "id": 8,
+    "codigo": "70",
+    "imagen": "70.jpg",
+    "descripcion": "Rebaba"
+  },
+  {
+    "id": 9,
+    "codigo": "74p",
+    "imagen": "74p.jpg",
+    "descripcion": "Marca de trabajo de pintura"
+  },
+  {
+    "id": 10,
+    "codigo": "78f",
+    "imagen": "78f.jpg",
+    "descripcion": "Ampolla"
+  }
+]
