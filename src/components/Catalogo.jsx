@@ -4,6 +4,7 @@
 import BordeRotating from "./luz-borde/BordeRotating"
 import { useState, useEffect } from "react"
 import {obtenerDatos} from "../services/CatalogoServices"
+import{ Link } from "react-router-dom"
 import "./Catalogo.css";
 const imagenes = import.meta.glob(
     "../assets/imagenes*/*.jpg",
@@ -50,6 +51,11 @@ function buscarRines(texto) {
 <main>
     <section className="catalogo">
         <h1>Catalogo de Rines</h1>
+
+<Link to="/" >
+<button className="volver-button">Volver al inicio</button>
+</Link>
+
 <BordeRotating>
 
     <input type="text"

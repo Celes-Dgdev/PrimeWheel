@@ -84,7 +84,34 @@
 .rin-card p {
     color: #e6dfd0;
 }
+/* BUSCADOR */
+.catalogo input {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
 
+    background: #101010;
+    color: #fff;
+
+    border: 1px solid #b88a32;
+    border-radius: 10px;
+
+    font-size: 16px;
+    outline: none;
+
+    transition: all 0.3s ease;
+}
+
+/* TEXTO DEL PLACEHOLDER */
+.catalogo input::placeholder {
+    color: #aaa;
+}
+
+/* CUANDO SELECCIONAS EL INPUT */
+.catalogo input:focus {
+    border-color: #ffe58a;
+    box-shadow: 0 0 12px rgba(255, 215, 80, 0.5);
+}
 /* TABLETS */
 @media (max-width: 768px) {
 

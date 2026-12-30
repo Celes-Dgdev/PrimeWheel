@@ -2,6 +2,7 @@
 
 import { obtenerDatos } from "../services/DefectosServices"
 import { useState, useEffect } from "react"
+import { Link } from "react-router-dom"
 import "./CatalogoDefectos.css"
 const imagenes = import.meta.glob(
     "../assets/defectos/*",
@@ -40,6 +41,10 @@ function buscarDefecto(texto){
 <section>
     <div>
         <h1>Catalogo de Defectos</h1>
+
+<Link to="/">
+<button>regresar al inicio</button></Link>
+
         <input type="text"
         placeholder="busca por nombre del defecto o codigo"
         value={busqueda}onChange={(e)=>{
